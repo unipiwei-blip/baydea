@@ -38,14 +38,15 @@
       "@type": "ItemList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "韩国乙支大学 2027 年 3 月 3+1 专升本项目", "url": "https://www.baydea.com/admission-eulji-3plus1.html" },
-        { "@type": "ListItem", "position": 2, "name": "云南财经大学 × 英国爱丁堡龙比亚大学信息科学硕士项目 2027 招生简章", "url": "https://www.baydea.com/admission-ynufe-napier.html" }
+        { "@type": "ListItem", "position": 2, "name": "云南财经大学 × 英国爱丁堡龙比亚大学信息科学硕士项目 2027 招生简章", "url": "https://www.baydea.com/admission-ynufe-napier.html" },
+        { "@type": "ListItem", "position": 3, "name": "东莞理工学院 × 英国爱丁堡龙比亚大学中外合作办学硕士项目 2027 招生简章", "url": "https://www.baydea.com/admission-dgut-napier.html" }
       ]
     }
   }
   </script>
   <style>
-  .proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; max-width: 1080px; margin: 0 auto; }
-  .proj-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; transition: transform 0.25s ease, box-shadow 0.25s ease; }
+  .proj-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; max-width: 1080px; margin: 0 auto; }
+  .proj-card { flex: 0 1 calc(50% - 16px); display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; transition: transform 0.25s ease, box-shadow 0.25s ease; }
   .proj-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); }
   .proj-card__cover { aspect-ratio: 21 / 9; overflow: hidden; background: var(--navy-800); }
   .proj-card__cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -59,7 +60,7 @@
   .proj-card__facts span { font-size: 12.5px; color: var(--muted); }
   .proj-card__more { display: inline-block; font-size: 14px; font-weight: 700; color: var(--blue-600); }
   .proj-tip { max-width: 1080px; margin: 36px auto 0; padding: 18px 24px; background: #F3F7FB; border-radius: 14px; text-align: center; font-size: 14px; color: #4A5C75; line-height: 1.9; }
-  @media (max-width: 900px) { .proj-grid { grid-template-columns: 1fr; gap: 24px; } }
+  @media (max-width: 900px) { .proj-grid { gap: 24px; } .proj-card { flex-basis: 100%; } }
   @media (max-width: 560px) { .proj-card__body { padding: 22px 18px 26px; } .proj-card__facts b { font-size: 14px; } }
   </style>
 </head>
@@ -141,6 +142,21 @@
               <div><b>2 年</b><span>学制</span></div>
               <div><b>100 人</b><span>招生计划</span></div>
               <div><b>17.9 万</b><span>学费总额</span></div>
+            </div>
+            <span class="proj-card__more">查看项目详情 →</span>
+          </div>
+        </a>
+
+        <a class="proj-card" href="admission-dgut-napier.html">
+          <div class="proj-card__cover"><img src="assets/img/cover-admission-dgut-napier.jpg" alt="东莞理工学院爱丁堡龙比亚大学合作硕士项目"></div>
+          <div class="proj-card__body">
+            <span class="proj-card__tag">中外合作办学 · 硕士 · 2027 级招生</span>
+            <h3>东莞理工学院 × 英国爱丁堡龙比亚大学中外合作办学硕士项目 2027 招生简章</h3>
+            <p>教育部批准的两个专业，1.5+0 全程东莞就读、周末上课；自主招生免统考，学费 15 万元，首个考核批次 12 月 19 日。</p>
+            <div class="proj-card__facts">
+              <div><b>1.5 年</b><span>基本学制</span></div>
+              <div><b>2 个</b><span>招生专业</span></div>
+              <div><b>15 万</b><span>学费总额</span></div>
             </div>
             <span class="proj-card__more">查看项目详情 →</span>
           </div>

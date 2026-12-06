@@ -39,12 +39,14 @@
   .fact-card b { display:block; color:var(--navy-800); font-size:22px; line-height:1.4; }
   .fact-card span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
   .stat-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
-  .stat-card { padding:24px; border-radius:14px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); }
-  .stat-card b { display:block; color:var(--blue-600); font-size:34px; line-height:1.2; margin-bottom:8px; }
-  .stat-card span { color:var(--muted); font-size:14px; }
+  .stat-card { padding:24px; border-radius:14px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); text-align:center; }
+  .stat-card b { display:block; color:var(--blue-600); font-size:34px; line-height:1.2; margin-bottom:8px; text-align:center; }
+  .stat-card span { display:block; color:var(--muted); font-size:14px; text-align:center; }
   .project-table { width:100%; border-collapse:collapse; margin:24px 0; font-size:15px; }
   .project-table th,.project-table td { border:1px solid var(--line); padding:12px 16px; text-align:left; vertical-align:top; line-height:1.75; }
   .project-table th { width:170px; background:var(--bg); color:var(--navy-800); font-weight:700; }
+  .deliverable-table th,.deliverable-table td { text-align:center; vertical-align:middle; }
+  .deliverable-table th { width:80px; }
   .day-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
   .day-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:var(--shadow-1); }
   .day-card .day-label { color:var(--gold-500); font-weight:800; font-size:14px; }
@@ -58,11 +60,11 @@
   .info-card { background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; }
   .info-card b { color:var(--navy-800); }
   .info-card p { text-indent:0; font-size:15px; }
-  .mentor-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:var(--shadow-1); }
-  .mentor-card .initial { display:inline-flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:8px; background:var(--navy-800); color:var(--gold-400); font-size:20px; font-weight:800; margin-bottom:12px; }
-  .mentor-card h4 { color:var(--navy-800); font-size:18px; }
-  .mentor-card p { text-indent:0; color:var(--muted); font-size:14px; }
-  .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); color:var(--blue-600); font-weight:700; }
+  .mentor-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:var(--shadow-1); text-align:center; }
+  .mentor-card .initial { display:flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:8px; background:var(--navy-800); color:var(--gold-400); font-size:20px; font-weight:800; margin:0 auto 12px; }
+  .mentor-card h4 { color:var(--navy-800); font-size:18px; text-align:center; }
+  .mentor-card p { text-indent:0; color:var(--muted); font-size:14px; text-align:center; }
+  .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); color:var(--blue-600); font-weight:700; text-align:center; }
   .signup-card { display:grid; grid-template-columns:1fr 280px; gap:32px; align-items:center; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); border-radius:18px; padding:28px; margin-top:24px; }
   .signup-price { font-size:52px; color:var(--navy-800); font-weight:800; line-height:1.2; }
   .signup-qr { text-align:center; }
@@ -239,7 +241,7 @@
         </div>
 
         <h2>六、结营带走五件交付物</h2>
-        <table class="project-table">
+        <table class="project-table deliverable-table">
           <tr><th>1</th><td><b>Discovery 文档</b>　业务目标与成功标准</td></tr>
           <tr><th>2</th><td><b>可运行的 POC</b>　工作流、Skill 或 Agent</td></tr>
           <tr><th>3</th><td><b>Eval 报告</b>　评估集能重跑，数字可追溯</td></tr>

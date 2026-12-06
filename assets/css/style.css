@@ -548,6 +548,8 @@ a.news-card { display: flex; }
   .container { padding: 0 22px; }
   .hero__inner { padding: 130px 22px 72px; }
   .hero h1 { font-size: clamp(28px, 8vw, 34px); }
+  .hero__actions { gap: 8px; flex-wrap: nowrap; }
+  .hero__actions .btn { padding: 9px 10px; font-size: 13px; white-space: nowrap; }
   .page-hero { padding: 150px 0 68px; }
   .section { padding: 60px 0; }
   .inews-item__body { padding: 20px 18px 22px; }

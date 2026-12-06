@@ -31,24 +31,33 @@
   .project-page h2 { margin:52px 0 18px; font-size:28px; line-height:1.45; color:var(--navy-800); text-align:left; text-indent:2em; }
   .project-page h3 { margin:22px 0 12px; font-size:19px; line-height:1.55; color:var(--navy-800); text-align:left; text-indent:2em; }
   .project-page p { text-align:left; text-indent:2em; color:var(--ink); }
+  .page-hero--fde { background:linear-gradient(135deg,#081A38 0%,#0B2545 42%,#13315C 72%,#1D3568 100%); }
+  .page-hero--fde::before { content:""; position:absolute; inset:0; z-index:1; background-image:linear-gradient(rgba(46,124,246,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(46,124,246,.14) 1px,transparent 1px); background-size:56px 56px; -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25) 65%,transparent); mask-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25) 65%,transparent); }
+  .page-hero--fde .container { position:relative; z-index:2; }
+  .ai-chip { display:inline-flex; align-items:center; gap:9px; margin-top:18px; padding:7px 14px; border-radius:999px; border:1px solid rgba(124,92,214,.55); background:rgba(124,92,214,.18); color:#E3EEFF; font-size:13px; letter-spacing:.08em; }
+  .ai-dot { width:8px; height:8px; border-radius:50%; background:var(--gold-400); box-shadow:0 0 0 5px rgba(240,162,46,.18),0 0 16px rgba(240,162,46,.65); }
+  .hero-ai-visual { position:absolute; right:3%; top:50%; transform:translateY(-50%); width:420px; max-width:42vw; z-index:1; opacity:.42; pointer-events:none; }
+  .hero-ai-visual svg { width:100%; height:auto; display:block; filter:drop-shadow(0 0 18px rgba(46,124,246,.35)); }
   .project-page ul { padding-left:2em; }
   .project-page li { margin-bottom:8px; }
-  .project-lead { padding:24px 28px; background:var(--bg); border-radius:16px; border:1px solid var(--line); margin-bottom:28px; }
+  .project-lead { padding:24px 28px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border-radius:16px; border:1px solid rgba(27,95,217,.24); box-shadow:0 6px 18px rgba(11,37,69,.06); margin-bottom:28px; }
   .fact-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
-  .fact-card { background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; text-align:center; }
+  .fact-card { background:var(--bg); border:1px solid rgba(27,95,217,.28); border-radius:14px; padding:22px; text-align:center; box-shadow:0 4px 14px rgba(11,37,69,.05); }
   .fact-card b { display:block; color:var(--navy-800); font-size:22px; line-height:1.4; }
   .fact-card span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
   .stat-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
-  .stat-card { padding:24px; border-radius:14px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); text-align:center; }
+  .stat-card { padding:24px; border-radius:14px; background:linear-gradient(135deg,#F5F8FC,#E7E4FF); border:1px solid rgba(124,92,214,.32); text-align:center; box-shadow:0 4px 14px rgba(124,92,214,.08); }
   .stat-card b { display:block; color:var(--blue-600); font-size:34px; line-height:1.2; margin-bottom:8px; text-align:center; }
   .stat-card span { display:block; color:var(--muted); font-size:14px; text-align:center; }
   .project-table { width:100%; border-collapse:collapse; margin:24px 0; font-size:15px; }
-  .project-table th,.project-table td { border:1px solid var(--line); padding:12px 16px; text-align:left; vertical-align:top; line-height:1.75; }
-  .project-table th { width:170px; background:var(--bg); color:var(--navy-800); font-weight:700; }
+  .project-table th,.project-table td { border:1px solid #CFDCEC; padding:12px 16px; text-align:left; vertical-align:top; line-height:1.75; }
+  .project-table th { width:170px; background:linear-gradient(135deg,#E3EEFF,#F3F7FB); color:var(--navy-800); font-weight:700; }
+  .signup-card .project-table th,.signup-card .project-table td { text-align:center; vertical-align:middle; }
+  .signup-card .project-table th { width:110px; background:rgba(27,95,217,.10); }
   .deliverable-table th,.deliverable-table td { text-align:center; vertical-align:middle; }
   .deliverable-table th { width:80px; }
   .day-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
-  .day-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:var(--shadow-1); }
+  .day-card { background:#fff; border:1px solid rgba(27,95,217,.26); border-radius:14px; padding:22px; box-shadow:0 6px 18px rgba(11,37,69,.07); }
   .day-card .day-label { color:var(--gold-500); font-weight:800; font-size:14px; }
   .day-card h4 { color:var(--navy-800); font-size:20px; margin:6px 0 14px; }
   .day-card dl { margin:0; }
@@ -57,27 +66,28 @@
   .deliverable { margin-top:14px; padding:12px 14px; background:var(--navy-800); color:#fff; border-radius:10px; font-size:14px; }
   .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
   .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
-  .info-card { background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .info-card { background:var(--bg); border:1px solid rgba(27,95,217,.26); border-radius:14px; padding:22px; box-shadow:0 4px 14px rgba(11,37,69,.05); }
   .info-card b { color:var(--navy-800); }
   .info-card p { text-indent:0; font-size:15px; }
-  .mentor-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:var(--shadow-1); text-align:center; }
+  .mentor-card { background:#fff; border:1px solid rgba(124,92,214,.28); border-radius:14px; padding:20px; box-shadow:0 6px 18px rgba(124,92,214,.08); text-align:center; }
   .mentor-card .initial { display:flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:8px; background:var(--navy-800); color:var(--gold-400); font-size:20px; font-weight:800; margin:0 auto 12px; }
   .mentor-card h4 { color:var(--navy-800); font-size:18px; text-align:center; }
   .mentor-card p { text-indent:0; color:var(--muted); font-size:14px; text-align:center; }
   .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); color:var(--blue-600); font-weight:700; text-align:center; }
-  .signup-card { display:grid; grid-template-columns:1fr 280px; gap:32px; align-items:center; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); border-radius:18px; padding:28px; margin-top:24px; }
-  .signup-price { font-size:52px; color:var(--navy-800); font-weight:800; line-height:1.2; }
+  .signup-card { display:grid; grid-template-columns:1fr 280px; gap:32px; align-items:center; background:linear-gradient(135deg,#F5F8FC,#E3EEFF 55%,#E7E4FF); border:1px solid rgba(124,92,214,.32); border-radius:18px; padding:28px; margin-top:24px; box-shadow:0 8px 24px rgba(11,37,69,.08); }
+  .signup-price { font-size:52px; font-weight:800; line-height:1.2; background:linear-gradient(90deg,#1B5FD9,#7C5CD6); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .signup-qr { text-align:center; }
   .signup-qr img { width:100%; max-width:260px; height:auto; object-fit:contain; display:block; margin:0 auto; border-radius:12px; border:1px solid var(--line); }
   .signup-qr p { text-indent:0; text-align:center; color:var(--muted); font-size:14px; margin-top:8px; }
   .project-note { margin-top:18px; padding:14px 18px; background:var(--bg); border-left:4px solid var(--gold-500); color:var(--muted); font-size:14px; text-indent:0; }
   .pill-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
-  .pill { border:1px solid var(--line); background:var(--bg); border-radius:999px; padding:7px 16px; color:var(--navy-700); font-size:14px; }
+  .pill { border:1px solid rgba(124,92,214,.28); background:linear-gradient(135deg,#F5F8FC,#EEEBFF); border-radius:999px; padding:7px 16px; color:var(--navy-700); font-size:14px; }
   @media (max-width: 900px) {
     .fact-grid,.day-grid,.grid-3 { grid-template-columns:1fr; }
     .grid-2,.stat-grid { grid-template-columns:1fr; }
     .signup-card { grid-template-columns:1fr; }
     .signup-qr img { max-width:240px; }
+    .hero-ai-visual { display:none; }
   }
 </style>
   <script type="application/ld+json">
@@ -145,10 +155,24 @@
     </div>
   </header>
 
-  <section class="page-hero" style="min-height:auto;padding-bottom:64px;background:#0B2545;">
+  <section class="page-hero page-hero--fde" style="min-height:auto;padding-bottom:64px;">
+    <div class="hero-ai-visual" aria-hidden="true">
+      <svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="fdeLine" x1="0" y1="0" x2="420" y2="300" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2E7CF6"/><stop offset="0.55" stop-color="#7C5CD6"/><stop offset="1" stop-color="#F0A22E"/>
+          </linearGradient>
+        </defs>
+        <path d="M58 92 L168 48 L292 78 L360 172 L250 248 L110 218 Z M168 48 L250 248 M292 78 L110 218 M58 92 L360 172" stroke="url(#fdeLine)" stroke-width="1.4" fill="none"/>
+        <circle cx="58" cy="92" r="6" fill="#2E7CF6"/><circle cx="168" cy="48" r="5" fill="#F0A22E"/><circle cx="292" cy="78" r="7" fill="#7C5CD6"/>
+        <circle cx="360" cy="172" r="6" fill="#2E7CF6"/><circle cx="250" cy="248" r="5" fill="#F0A22E"/><circle cx="110" cy="218" r="7" fill="#7C5CD6"/>
+        <circle cx="215" cy="150" r="11" fill="rgba(240,162,46,.22)" stroke="#F0A22E" stroke-width="1.5"/>
+      </svg>
+    </div>
     <div class="container">
       <nav class="breadcrumb" aria-label="面包屑"><a href="https://www.baydea.com">首页</a> / 项目详情 / FDE 前线部署工程师实战营</nav>
       <h1>FDE 前线部署工程师实战营</h1>
+      <div class="ai-chip"><span class="ai-dot"></span>AI 交付 · FDE 前线部署工程师</div>
       <p>三天，把一个真实业务流程做成能上线的 AI 交付作品。2026 年 12 月 25—27 日，深圳线下集训，课后 30 天陪跑。</p>
       <div class="hero__actions" style="margin-top:24px;">
         <a class="btn btn--gold" href="#signup">立即报名</a>
@@ -288,7 +312,6 @@
               <tr><th>地点</th><td>深圳</td></tr>
               <tr><th>咨询</th><td>contact@bayaiu.ai</td></tr>
             </table>
-            <a class="btn btn--gold" href="mailto:contact@bayaiu.ai">邮件咨询</a>
           </div>
           <div class="signup-qr">
             <img src="assets/img/fde-bootcamp-qr.jpg" alt="扫码加微信报名">

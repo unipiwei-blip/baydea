@@ -26,10 +26,11 @@
   <meta itemprop="description" content="FDE 前线部署工程师实战营：2026 年 12 月 25—27 日深圳线下集训，课后 30 天陪跑，六位导师带学员完成 Discovery 文档、POC、Eval 报告、上线方案与客户汇报 Deck。">
   <meta itemprop="image" content="https://www.baydea.com/assets/img/share-brand.jpg">
   <style>
-  .project-wrap { max-width: 1080px; margin: 0 auto; }
+  .project-wrap { max-width:1080px; margin:0 auto; padding:30px; border-radius:24px; border:1px solid rgba(26,107,255,.12); background:radial-gradient(720px 420px at 92% 0%,rgba(26,107,255,.12),transparent 70%),radial-gradient(620px 420px at 0% 40%,rgba(122,75,255,.10),transparent 70%),linear-gradient(180deg,#F7FBFF,#EEF6FF 55%,#F8FBFF); }
+  .project-cover { margin-bottom:28px; }
   .project-cover img { width:100%; height:auto; object-fit:contain; display:block; border-radius:16px; }
-  .project-page h2 { margin:52px 0 18px; font-size:28px; line-height:1.45; color:var(--navy-800); text-align:left; text-indent:2em; }
-  .project-page h3 { margin:22px 0 12px; font-size:19px; line-height:1.55; color:var(--navy-800); text-align:left; text-indent:2em; }
+  .project-page h2 { margin:52px 0 18px; font-size:28px; line-height:1.45; font-weight:800; text-align:left; text-indent:2em; background:linear-gradient(100deg,#1668FF 8%,#7A4BFF 52%,#E2157F 96%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .project-page h3 { margin:22px 0 12px; font-size:19px; line-height:1.55; color:#1668FF; text-align:left; text-indent:2em; }
   .project-page p { text-align:left; text-indent:2em; color:var(--ink); }
   .page-hero--fde { background:linear-gradient(135deg,#081A38 0%,#0B2545 42%,#13315C 72%,#1D3568 100%); }
   .page-hero--fde::before { content:""; position:absolute; inset:0; z-index:1; background-image:linear-gradient(rgba(46,124,246,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(46,124,246,.14) 1px,transparent 1px); background-size:56px 56px; -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25) 65%,transparent); mask-image:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.25) 65%,transparent); }
@@ -40,6 +41,7 @@
   .hero-ai-visual svg { width:100%; height:auto; display:block; filter:drop-shadow(0 0 18px rgba(46,124,246,.35)); }
   .project-page ul { padding-left:2em; }
   .project-page li { margin-bottom:8px; }
+  .project-page .project-lead,.project-page .fact-card,.project-page .stat-card,.project-page .day-card,.project-page .info-card,.project-page .mentor-card,.project-page .signup-card { backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
   .project-lead { padding:24px 28px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border-radius:16px; border:1px solid rgba(27,95,217,.24); box-shadow:0 6px 18px rgba(11,37,69,.06); margin-bottom:28px; }
   .fact-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
   .fact-card { background:var(--bg); border:1px solid rgba(27,95,217,.28); border-radius:14px; padding:22px; text-align:center; box-shadow:0 4px 14px rgba(11,37,69,.05); }
@@ -58,24 +60,23 @@
   .deliverable-table th { width:80px; }
   .day-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
   .day-card { background:#fff; border:1px solid rgba(27,95,217,.26); border-radius:14px; padding:22px; box-shadow:0 6px 18px rgba(11,37,69,.07); }
-  .day-card .day-label { color:var(--gold-500); font-weight:800; font-size:14px; }
+  .day-card .day-label { font-weight:800; font-size:14px; background:linear-gradient(90deg,#1A6BFF,#E2157F); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .day-card h4 { color:var(--navy-800); font-size:20px; margin:6px 0 14px; }
   .day-card dl { margin:0; }
   .day-card dt { color:var(--navy-800); font-weight:700; margin-top:12px; }
   .day-card dd { color:var(--muted); font-size:14px; }
-  .deliverable { margin-top:14px; padding:12px 14px; background:var(--navy-800); color:#fff; border-radius:10px; font-size:14px; }
+  .deliverable { margin-top:14px; padding:12px 14px; background:linear-gradient(135deg,#E3EEFF,#EEEBFF); border:1px solid rgba(26,107,255,.22); color:var(--navy-800); border-radius:10px; font-size:14px; font-weight:700; }
   .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
   .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
   .info-card { background:var(--bg); border:1px solid rgba(27,95,217,.26); border-radius:14px; padding:22px; box-shadow:0 4px 14px rgba(11,37,69,.05); }
   .info-card b { color:var(--navy-800); }
   .info-card p { text-indent:0; font-size:15px; }
   .mentor-card { background:#fff; border:1px solid rgba(124,92,214,.28); border-radius:14px; padding:20px; box-shadow:0 6px 18px rgba(124,92,214,.08); text-align:center; }
-  .mentor-card .initial { display:flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:8px; background:var(--navy-800); color:var(--gold-400); font-size:20px; font-weight:800; margin:0 auto 12px; }
   .mentor-card h4 { color:var(--navy-800); font-size:18px; text-align:center; }
   .mentor-card p { text-indent:0; color:var(--muted); font-size:14px; text-align:center; }
-  .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); color:var(--blue-600); font-weight:700; text-align:center; }
+  .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid rgba(26,107,255,.18); font-weight:700; text-align:center; background:linear-gradient(90deg,#1A6BFF,#7A4BFF); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .signup-card { display:grid; grid-template-columns:1fr 280px; gap:32px; align-items:center; background:linear-gradient(135deg,#F5F8FC,#E3EEFF 55%,#E7E4FF); border:1px solid rgba(124,92,214,.32); border-radius:18px; padding:28px; margin-top:24px; box-shadow:0 8px 24px rgba(11,37,69,.08); }
-  .signup-price { font-size:52px; font-weight:800; line-height:1.2; background:linear-gradient(90deg,#1B5FD9,#7C5CD6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .signup-price { font-size:52px; font-weight:800; line-height:1.2; background:linear-gradient(100deg,#1668FF 8%,#7A4BFF 52%,#E2157F 96%); -webkit-background-clip:text; background-clip:text; color:transparent; }
   .signup-qr { text-align:center; }
   .signup-qr img { width:100%; max-width:260px; height:auto; object-fit:contain; display:block; margin:0 auto; border-radius:12px; border:1px solid var(--line); }
   .signup-qr p { text-indent:0; text-align:center; color:var(--muted); font-size:14px; margin-top:8px; }
@@ -83,6 +84,7 @@
   .pill-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
   .pill { border:1px solid rgba(124,92,214,.28); background:linear-gradient(135deg,#F5F8FC,#EEEBFF); border-radius:999px; padding:7px 16px; color:var(--navy-700); font-size:14px; }
   @media (max-width: 900px) {
+    .project-wrap { padding:18px; border-radius:18px; }
     .fact-grid,.day-grid,.grid-3 { grid-template-columns:1fr; }
     .grid-2,.stat-grid { grid-template-columns:1fr; }
     .signup-card { grid-template-columns:1fr; }
@@ -277,12 +279,12 @@
         <h2>七、六位导师</h2>
         <p>硅谷方法、国内落地、组织与人，三类经验配齐。</p>
         <div class="grid-2">
-          <div class="mentor-card"><div class="initial">蔡</div><h4>蔡继军 Jimmy Cai</h4><p>美国硅谷人工智能研究院副院长<br>BayAIU 创始人<br>AGI Summit 主理人</p><div class="teach">本期主讲：硅谷视角下的 FDE</div></div>
-          <div class="mentor-card"><div class="initial">R</div><h4>Rebecca</h4><p>Agentic AI Architect<br>前 Meta GenAI、Google<br>FDE 实战营核心技术主讲</p><div class="teach">本期主讲：从 Agent 到上线</div></div>
-          <div class="mentor-card"><div class="initial">刘</div><h4>刘志斌博士 ROCK</h4><p>人工智能心理学家<br>美国硅谷人工智能研究院高级研究员</p><div class="teach">本期主讲：AI 时代的超级提问力</div></div>
-          <div class="mentor-card"><div class="initial">章</div><h4>章陶 Tomas</h4><p>零一数科 FDE 专家<br>企业 AI 转型专家<br>前企微 SCRM 独角兽 COO / CPO<br>曾腾讯 / 微信行业产品 Leader</p><div class="teach">本期主讲：老板视角的 AI 转型规划</div></div>
-          <div class="mentor-card"><div class="initial">郑</div><h4>郑兴明</h4><p>零一数科 FDE 专家<br>前上市集团产品负责人<br>服务超过 200 家 500 强企业</p><div class="teach">本期主讲：业务流程重构与人机协同</div></div>
-          <div class="mentor-card"><div class="initial">付</div><h4>付毅 Free</h4><p>零一数科 FDE 专家<br>企业级 AI Agent 架构师<br>前独角兽企业 CIO<br>曾任腾讯多款海量用户游戏研发负责人</p><div class="teach">本期主讲：企业级 Agent 架构与 Skill 设计</div></div>
+          <div class="mentor-card"><h4>蔡继军 Jimmy Cai</h4><p>美国硅谷人工智能研究院副院长<br>BayAIU 创始人<br>AGI Summit 主理人</p><div class="teach">本期主讲：硅谷视角下的 FDE</div></div>
+          <div class="mentor-card"><h4>Rebecca</h4><p>Agentic AI Architect<br>前 Meta GenAI、Google<br>FDE 实战营核心技术主讲</p><div class="teach">本期主讲：从 Agent 到上线</div></div>
+          <div class="mentor-card"><h4>刘志斌博士 ROCK</h4><p>人工智能心理学家<br>美国硅谷人工智能研究院高级研究员</p><div class="teach">本期主讲：AI 时代的超级提问力</div></div>
+          <div class="mentor-card"><h4>章陶 Tomas</h4><p>零一数科 FDE 专家<br>企业 AI 转型专家<br>前企微 SCRM 独角兽 COO / CPO<br>曾腾讯 / 微信行业产品 Leader</p><div class="teach">本期主讲：老板视角的 AI 转型规划</div></div>
+          <div class="mentor-card"><h4>郑兴明</h4><p>零一数科 FDE 专家<br>前上市集团产品负责人<br>服务超过 200 家 500 强企业</p><div class="teach">本期主讲：业务流程重构与人机协同</div></div>
+          <div class="mentor-card"><h4>付毅 Free</h4><p>零一数科 FDE 专家<br>企业级 AI Agent 架构师<br>前独角兽企业 CIO<br>曾任腾讯多款海量用户游戏研发负责人</p><div class="teach">本期主讲：企业级 Agent 架构与 Skill 设计</div></div>
         </div>
 
         <h2>八、四条路径，找到你的位置</h2>

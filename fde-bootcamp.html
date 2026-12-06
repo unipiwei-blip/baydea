@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="baidu-site-verification" content="codeva-RsZgJMClXq" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FDE 前线部署工程师实战营｜2026 年 12 月深圳线下集训 — 湾区（广东）数字经济研究院</title>
+  <meta name="description" content="FDE 前线部署工程师实战营：2026 年 12 月 25—27 日深圳线下集训，课后 30 天陪跑，六位导师带学员完成 Discovery 文档、POC、Eval 报告、上线方案与客户汇报 Deck。">
+  <meta name="keywords" content="FDE,前线部署工程师,AI交付,Agent,实战营,深圳培训,BayAIU,AI Agent,Eval, Demo Day">
+  <link rel="canonical" href="https://www.baydea.com/fde-bootcamp.html">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <link rel="apple-touch-icon" href="assets/img/favicon-192.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="湾区（广东）数字经济研究院">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="FDE 前线部署工程师实战营｜2026 年 12 月深圳线下集训 — 湾区（广东）数字经济研究院">
+  <meta property="og:description" content="FDE 前线部署工程师实战营：2026 年 12 月 25—27 日深圳线下集训，课后 30 天陪跑，六位导师带学员完成 Discovery 文档、POC、Eval 报告、上线方案与客户汇报 Deck。">
+  <meta property="og:url" content="https://www.baydea.com/fde-bootcamp.html">
+  <meta property="og:image" content="https://www.baydea.com/assets/img/share-brand.jpg">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="400">
+  <meta name="twitter:card" content="summary">
+  <meta itemprop="name" content="FDE 前线部署工程师实战营｜2026 年 12 月深圳线下集训 — 湾区（广东）数字经济研究院">
+  <meta itemprop="description" content="FDE 前线部署工程师实战营：2026 年 12 月 25—27 日深圳线下集训，课后 30 天陪跑，六位导师带学员完成 Discovery 文档、POC、Eval 报告、上线方案与客户汇报 Deck。">
+  <meta itemprop="image" content="https://www.baydea.com/assets/img/share-brand.jpg">
+  <style>
+  .project-wrap { max-width: 1080px; margin: 0 auto; }
+  .project-cover img { width:100%; height:auto; object-fit:contain; display:block; border-radius:16px; }
+  .project-page h2 { margin:52px 0 18px; font-size:28px; line-height:1.45; color:var(--navy-800); text-align:left; text-indent:2em; }
+  .project-page h3 { margin:22px 0 12px; font-size:19px; line-height:1.55; color:var(--navy-800); text-align:left; text-indent:2em; }
+  .project-page p { text-align:left; text-indent:2em; color:var(--ink); }
+  .project-page ul { padding-left:2em; }
+  .project-page li { margin-bottom:8px; }
+  .project-lead { padding:24px 28px; background:var(--bg); border-radius:16px; border:1px solid var(--line); margin-bottom:28px; }
+  .fact-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
+  .fact-card { background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; text-align:center; }
+  .fact-card b { display:block; color:var(--navy-800); font-size:22px; line-height:1.4; }
+  .fact-card span { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+  .stat-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
+  .stat-card { padding:24px; border-radius:14px; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); }
+  .stat-card b { display:block; color:var(--blue-600); font-size:34px; line-height:1.2; margin-bottom:8px; }
+  .stat-card span { color:var(--muted); font-size:14px; }
+  .project-table { width:100%; border-collapse:collapse; margin:24px 0; font-size:15px; }
+  .project-table th,.project-table td { border:1px solid var(--line); padding:12px 16px; text-align:left; vertical-align:top; line-height:1.75; }
+  .project-table th { width:170px; background:var(--bg); color:var(--navy-800); font-weight:700; }
+  .day-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
+  .day-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; box-shadow:var(--shadow-1); }
+  .day-card .day-label { color:var(--gold-500); font-weight:800; font-size:14px; }
+  .day-card h4 { color:var(--navy-800); font-size:20px; margin:6px 0 14px; }
+  .day-card dl { margin:0; }
+  .day-card dt { color:var(--navy-800); font-weight:700; margin-top:12px; }
+  .day-card dd { color:var(--muted); font-size:14px; }
+  .deliverable { margin-top:14px; padding:12px 14px; background:var(--navy-800); color:#fff; border-radius:10px; font-size:14px; }
+  .grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin:24px 0; }
+  .grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin:24px 0; }
+  .info-card { background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:22px; }
+  .info-card b { color:var(--navy-800); }
+  .info-card p { text-indent:0; font-size:15px; }
+  .mentor-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; box-shadow:var(--shadow-1); }
+  .mentor-card .initial { display:inline-flex; width:42px; height:42px; align-items:center; justify-content:center; border-radius:8px; background:var(--navy-800); color:var(--gold-400); font-size:20px; font-weight:800; margin-bottom:12px; }
+  .mentor-card h4 { color:var(--navy-800); font-size:18px; }
+  .mentor-card p { text-indent:0; color:var(--muted); font-size:14px; }
+  .mentor-card .teach { margin-top:12px; padding-top:12px; border-top:1px solid var(--line); color:var(--blue-600); font-weight:700; }
+  .signup-card { display:grid; grid-template-columns:1fr 280px; gap:32px; align-items:center; background:linear-gradient(135deg,#F5F8FC,#E3EEFF); border:1px solid var(--line); border-radius:18px; padding:28px; margin-top:24px; }
+  .signup-price { font-size:52px; color:var(--navy-800); font-weight:800; line-height:1.2; }
+  .signup-qr { text-align:center; }
+  .signup-qr img { width:100%; max-width:260px; height:auto; object-fit:contain; display:block; margin:0 auto; border-radius:12px; border:1px solid var(--line); }
+  .signup-qr p { text-indent:0; text-align:center; color:var(--muted); font-size:14px; margin-top:8px; }
+  .project-note { margin-top:18px; padding:14px 18px; background:var(--bg); border-left:4px solid var(--gold-500); color:var(--muted); font-size:14px; text-indent:0; }
+  .pill-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+  .pill { border:1px solid var(--line); background:var(--bg); border-radius:999px; padding:7px 16px; color:var(--navy-700); font-size:14px; }
+  @media (max-width: 900px) {
+    .fact-grid,.day-grid,.grid-3 { grid-template-columns:1fr; }
+    .grid-2,.stat-grid { grid-template-columns:1fr; }
+    .signup-card { grid-template-columns:1fr; }
+    .signup-qr img { max-width:240px; }
+  }
+</style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "FDE 前线部署工程师实战营",
+    "description": "2026 年 12 月 25—27 日深圳线下集训，课后 30 天陪跑，围绕 FDE 交付流程完成真实 AI 项目作品集。",
+    "url": "https://www.baydea.com/fde-bootcamp.html",
+    "image": "https://www.baydea.com/assets/img/cover-fde-bootcamp.jpg",
+    "provider": { "@type": "Organization", "name": "BayAIU", "url": "https://bayaiu.ai" },
+    "hasCourseInstance": {
+      "@type": "CourseInstance",
+      "courseMode": "Offline",
+      "courseWorkload": "3 days",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-27",
+      "location": { "@type": "Place", "name": "深圳" }
+    },
+    "offers": { "@type": "Offer", "price": "3980", "priceCurrency": "CNY", "availability": "https://schema.org/InStock" }
+  }
+  </script>
+</head>
+<body>
+  <img class="wx-share-thumb" src="https://www.baydea.com/assets/img/share-brand.jpg" alt="" width="300" height="300" aria-hidden="true">
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://www.baydea.com" aria-label="返回首页">
+        <img class="brand__mark" src="assets/img/logo-header.png" alt="湾区（广东）数字经济研究院">
+        <span>
+          <span class="brand__name">湾区（广东）数字经济研究院</span><br>
+          <span class="brand__sub">BAY AREA DIGITAL ECONOMY ACADEMY (GUANGDONG)</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航"><ul>
+          <li><a class="nav-link" href="https://www.baydea.com">首页</a></li>
+          <li><a class="nav-link" href="about.html">关于研究院</a></li>
+          <li class="nav-drop">
+            <a href="index.html#sectors">五大板块</a>
+            <div class="nav-drop__menu">
+              <a href="digital-economy.html"><span class="dot" style="background:#1B5FD9"></span>数字经济</a>
+              <a href="industry-college.html"><span class="dot" style="background:#F0A22E"></span>产业学院</a>
+              <a href="cross-border.html"><span class="dot" style="background:#0FA3A3"></span>跨境电商</a>
+              <a href="ai.html"><span class="dot" style="background:#7C5CD6"></span>人工智能</a>
+              <a href="international-education.html"><span class="dot" style="background:#E8590C"></span>国际教育</a>
+            </div>
+          </li>
+          <li class="nav-drop">
+            <a href="news.html">新闻资讯</a>
+            <div class="nav-drop__menu">
+              <a href="research-analysis.html"><span class="dot" style="background:#7C5CD6"></span>研究分析</a>
+              <a href="industry-news.html"><span class="dot" style="background:#F0A22E"></span>行业资讯</a>
+              <a href="admission-projects.html" class="is-active"><span class="dot" style="background:#E8590C"></span>推荐项目</a>
+              <a href="news.html"><span class="dot" style="background:#1B5FD9"></span>研究院动态</a>
+            </div>
+          </li>
+          <li><a class="nav-link" href="contact.html">联系我们</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn--gold nav-cta" href="contact.html">合作洽谈</a>
+        <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero" style="min-height:auto;padding-bottom:64px;background:#0B2545;">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑"><a href="https://www.baydea.com">首页</a> / 项目详情 / FDE 前线部署工程师实战营</nav>
+      <h1>FDE 前线部署工程师实战营</h1>
+      <p>三天，把一个真实业务流程做成能上线的 AI 交付作品。2026 年 12 月 25—27 日，深圳线下集训，课后 30 天陪跑。</p>
+      <div class="news-card__meta" style="margin-top:16px;"><span class="cat">培训项目</span><time>2026-12-06</time></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:56px;">
+    <div class="container project-wrap">
+      <div class="project-cover"><img src="assets/img/cover-fde-bootcamp.jpg" alt="FDE工程师实战营"></div>
+      <div class="project-page">
+        <div class="project-lead">
+          <p>硅谷 FDE 方法加上国内一线交付经验。六位导师带你走完发现、搭建、验证、上线四步，结营时手里有一套能写进简历的作品集。</p>
+          <div class="pill-row"><span class="pill">线下 3 天</span><span class="pill">课后 30 天陪跑</span><span class="pill">真实业务流程</span><span class="pill">五件交付物</span></div>
+        </div>
+
+        <div class="fact-grid">
+          <div class="fact-card"><b>12 月 25—27 日</b><span>周五至周日</span></div>
+          <div class="fact-card"><b>深圳</b><span>线下集训地点</span></div>
+          <div class="fact-card"><b>¥3,980 / 人</b><span>培训费用</span></div>
+        </div>
+
+        <h2>一、这门课的来源</h2>
+        <p>课程由两支一线团队共同设计：一支常驻硅谷，长期从事 FDE 交付和 Agent 架构；一支扎根国内，把 AI 落进餐饮、美妆、零售企业的日常流程。</p>
+        <p>FDE 岗位由 Palantir 带火：工程师驻场到客户一线，对业务结果负责。课程按发现、原型、验证、上线、放量五个阶段编排，强调“当堂做出东西”——每组认领一个真实流程，三天内做出能跑的工作流、Skill 或 Agent，同岗位的人拿真实任务跑一遍，跑通才算数。</p>
+        <p>课程案例来自讲师亲手操盘的项目，包括 48 天上线跨境宠物平台、132 天里 43 名员工自建 74 个 AI 助手的餐饮连锁，以及四周四轮迭代的美妆投放。</p>
+
+        <h2>二、为什么是现在</h2>
+        <div class="stat-grid">
+          <div class="stat-card"><b>+729%</b><span>Indeed 上的 FDE 职位数，一年内从 643 个涨到 5,330 个</span></div>
+          <div class="stat-card"><b>7,300+</b><span>2026 年前九个月美国发布的 FDE 职位，2023 年全年不到 200 个</span></div>
+          <div class="stat-card"><b>5%</b><span>MIT 调研显示，六成机构评估过企业级 AI 系统，只有 5% 进入生产</span></div>
+          <div class="stat-card"><b>约 2,000</b><span>Gartner 估计的在岗 FDE 人数，需求大约是它的四倍</span></div>
+        </div>
+        <p>模型和算力正在变成水电，利润在往懂业务、能落地的人和团队转移。FDE 的价值，不在于会不会调模型，而在于能不能把业务问题拆成可交付、可验证、可上线的系统。</p>
+
+        <h2>三、三天日程</h2>
+        <div class="day-grid">
+          <div class="day-card">
+            <div class="day-label">第一天 · 12 月 25 日 周五</div>
+            <h4>看清与发现</h4>
+            <dl>
+              <dt>蔡继军</dt><dd>硅谷视角下的 FDE：AI 认知、美国 FDE 产业、48 天跨境电商案例</dd>
+              <dt>刘志斌</dt><dd>AI 时代的超级提问力：业务诊断与价值创造</dd>
+              <dt>章陶</dt><dd>老板视角的 AI 转型规划：需求打分与第一仗</dd>
+            </dl>
+            <div class="deliverable">当天交付：Discovery 文档和成功标准表</div>
+          </div>
+          <div class="day-card">
+            <div class="day-label">第二天 · 12 月 26 日 周六</div>
+            <h4>设计与搭建</h4>
+            <dl>
+              <dt>郑兴明</dt><dd>业务流程重构与人机协同：哪些交给 AI，哪些必须由人判断</dd>
+              <dt>Rebecca</dt><dd>AI Agents：五级架构、工具设计与 MCP、上下文工程</dd>
+              <dt>付毅</dt><dd>企业级 Agent 架构与 Skill 设计：流程拆分、权限与数据安全</dd>
+              <dt>分组实操</dt><dd>把认领的流程做成能跑的工作流、Skill 或 Agent</dd>
+            </dl>
+            <div class="deliverable">当天交付：可运行的 POC 和一页架构说明</div>
+          </div>
+          <div class="day-card">
+            <div class="day-label">第三天 · 12 月 27 日 周日</div>
+            <h4>验证、上线与路演</h4>
+            <dl>
+              <dt>Rebecca</dt><dd>Evals 与 LLM Launch：评估集、上线检查清单、Go / No-Go</dd>
+              <dt>分组实操</dt><dd>补齐 Eval 报告和一页上线方案，路演彩排</dd>
+              <dt>Demo Day</dt><dd>每组路演，导师与企业评委扮演客户方负责人提问</dd>
+              <dt>蔡继军</dt><dd>FDE 职业路径与湾区机会，结营与证书</dd>
+            </dl>
+            <div class="deliverable">当天交付：Eval 报告、上线方案、客户汇报 Deck</div>
+          </div>
+        </div>
+
+        <h2>四、转型 FDE，常卡在这六处</h2>
+        <div class="grid-2">
+          <div class="info-card"><b>懂技术，说不清业务价值</b><p>用成功标准表，把需求落到一个经营指标上。</p></div>
+          <div class="info-card"><b>懂业务，做不出能跑的东西</b><p>双轨实操，不写代码也能交付工作流和 Skill。</p></div>
+          <div class="info-card"><b>试点成了，上不了线</b><p>做评估和上线闸门，拿数字做 Go / No-Go。</p></div>
+          <div class="info-card"><b>个人会用，公司不会跑</b><p>把骨干的经验沉淀成企业级 Skill。</p></div>
+          <div class="info-card"><b>想转 FDE，手里没有作品</b><p>结营带走五件交付物，直接放进作品集。</p></div>
+          <div class="info-card"><b>分不清真 FDE 和换壳驻场</b><p>用面试三问，先看岗位内容再看头衔。</p></div>
+        </div>
+
+        <h2>五、完整学习框架</h2>
+        <div class="grid-3">
+          <div class="info-card"><b>课前：带着真实流程进场</b><p>填选题表，选一个自己岗位上的真实流程；装好环境，看完预习录播。</p></div>
+          <div class="info-card"><b>集训：三天做完一个项目</b><p>六位导师授课，三段分组实操，一场 Demo Day。每组配一名助教。</p></div>
+          <div class="info-card"><b>课后：把作品打磨到能拿出手</b><p>30 天线上陪跑：每周答疑，作品集一对一点评，通过评审进入 FDE 人才库。</p></div>
+        </div>
+
+        <h2>六、结营带走五件交付物</h2>
+        <table class="project-table">
+          <tr><th>1</th><td><b>Discovery 文档</b>　业务目标与成功标准</td></tr>
+          <tr><th>2</th><td><b>可运行的 POC</b>　工作流、Skill 或 Agent</td></tr>
+          <tr><th>3</th><td><b>Eval 报告</b>　评估集能重跑，数字可追溯</td></tr>
+          <tr><th>4</th><td><b>上线方案</b>　放量阶段与 Go / No-Go</td></tr>
+          <tr><th>5</th><td><b>客户汇报 Deck</b>　Demo Day 路演用的那一份</td></tr>
+        </table>
+        <p>这套材料就是你的 FDE 作品集。</p>
+
+        <h2>七、六位导师</h2>
+        <p>硅谷方法、国内落地、组织与人，三类经验配齐。</p>
+        <div class="grid-2">
+          <div class="mentor-card"><div class="initial">蔡</div><h4>蔡继军 Jimmy Cai</h4><p>美国硅谷人工智能研究院副院长<br>BayAIU 创始人<br>AGI Summit 主理人</p><div class="teach">本期主讲：硅谷视角下的 FDE</div></div>
+          <div class="mentor-card"><div class="initial">R</div><h4>Rebecca</h4><p>Agentic AI Architect<br>前 Meta GenAI、Google<br>FDE 实战营核心技术主讲</p><div class="teach">本期主讲：从 Agent 到上线</div></div>
+          <div class="mentor-card"><div class="initial">刘</div><h4>刘志斌博士 ROCK</h4><p>人工智能心理学家<br>美国硅谷人工智能研究院高级研究员</p><div class="teach">本期主讲：AI 时代的超级提问力</div></div>
+          <div class="mentor-card"><div class="initial">章</div><h4>章陶 Tomas</h4><p>零一数科 FDE 专家<br>企业 AI 转型专家<br>前企微 SCRM 独角兽 COO / CPO<br>曾腾讯 / 微信行业产品 Leader</p><div class="teach">本期主讲：老板视角的 AI 转型规划</div></div>
+          <div class="mentor-card"><div class="initial">郑</div><h4>郑兴明</h4><p>零一数科 FDE 专家<br>前上市集团产品负责人<br>服务超过 200 家 500 强企业</p><div class="teach">本期主讲：业务流程重构与人机协同</div></div>
+          <div class="mentor-card"><div class="initial">付</div><h4>付毅 Free</h4><p>零一数科 FDE 专家<br>企业级 AI Agent 架构师<br>前独角兽企业 CIO<br>曾任腾讯多款海量用户游戏研发负责人</p><div class="teach">本期主讲：企业级 Agent 架构与 Skill 设计</div></div>
+        </div>
+
+        <h2>八、四条路径，找到你的位置</h2>
+        <div class="grid-2">
+          <div class="info-card"><b>工程师、技术负责人</b><p>走向 FDE、AI 解决方案架构师</p></div>
+          <div class="info-card"><b>产品、运营、业务骨干</b><p>走向业务侧 FDE、部署策略</p></div>
+          <div class="info-card"><b>咨询、售前、实施顾问</b><p>走向 AI 交付顾问</p></div>
+          <div class="info-card"><b>创业者、一人公司</b><p>走向对外承接 FDE 项目</p></div>
+        </div>
+        <p>企业可以 3 到 6 人组队报名，带一个真实流程进场。</p>
+
+        <h2>九、结营之后</h2>
+        <div class="grid-2">
+          <div class="info-card"><b>人才推荐：向硅谷湾区 AI 圈的企业推荐</b><p>作品集通过评审的学员进入 BayAIU FDE 人才库，向湾区 AI 圈（Bay AI Circle）的社区企业和合作企业推荐。</p></div>
+          <div class="info-card"><b>就业指导：从作品集到面试，有人带</b><p>简历和作品集一对一点评，FDE 面试三问拆解，小组模拟面试，一份中美 FDE 岗位地图。</p></div>
+        </div>
+        <div class="pill-row"><span class="pill">结业证书</span><span class="pill">FDE 校友社群</span><span class="pill">课件与模板包</span></div>
+        <p class="project-note">推荐以企业面试结果为准，不承诺录用。</p>
+
+        <h2 id="signup">十、学费与报名</h2>
+        <div class="signup-card">
+          <div>
+            <div class="signup-price">¥3,980 / 人</div>
+            <p>含 3 天线下集训、全套课件与模板包、课后 30 天线上陪跑、结业证书、湾区 AI 圈企业推荐与就业指导。</p>
+            <table class="project-table">
+              <tr><th>时间</th><td>12 月 25—27 日，周五至周日</td></tr>
+              <tr><th>地点</th><td>深圳</td></tr>
+              <tr><th>咨询</th><td>contact@bayaiu.ai</td></tr>
+            </table>
+            <a class="btn btn--gold" href="mailto:contact@bayaiu.ai">邮件咨询</a>
+          </div>
+          <div class="signup-qr">
+            <img src="assets/img/fde-bootcamp-qr.jpg" alt="扫码加微信报名">
+            <p>扫码加微信报名</p>
+          </div>
+        </div>
+        <p class="project-note">不含往返交通与住宿、第三方工具和模型调用费用。</p>
+      </div>
+    </div>
+  </section>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img class="footer-logo" src="assets/img/logo-header.png" alt="湾区（广东）数字经济研究院">
+          <div class="footer-brand__name">湾区（广东）数字经济研究院</div>
+          <div class="footer-brand__sub">BAY AREA DIGITAL ECONOMY ACADEMY (GUANGDONG)</div>
+          <p>立足粤港澳大湾区，围绕数字经济、产业学院、跨境电商、人工智能、国际教育五大板块，为政府、高校与企业提供智库研究与产教融合服务。</p>
+        </div>
+        <div>
+          <h4>业务板块</h4>
+          <ul>
+            <li><a href="digital-economy.html">数字经济</a></li>
+            <li><a href="industry-college.html">产业学院</a></li>
+            <li><a href="cross-border.html">跨境电商</a></li>
+            <li><a href="ai.html">人工智能</a></li>
+            <li><a href="international-education.html">国际教育</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>快速链接</h4>
+          <ul>
+            <li><a href="about.html">关于研究院</a></li>
+            <li><a href="index.html#sectors">五大板块</a></li>
+            <li><a href="industry-news.html">行业资讯</a></li>
+            <li><a href="news.html">研究院动态</a></li>
+            <li><a href="research-analysis.html">研究分析</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+            <li><a href="sitemap.html">网站地图</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系方式</h4>
+          <div class="footer-qr">
+            <img src="assets/img/qr-contact.jpg" alt="扫码添加微信咨询">
+            <p>扫码添加微信咨询</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>友情链接</h4>
+        <ul>
+          <li><a href="https://www.gdiis.com.cn/" target="_blank" rel="noopener">创享互联</a></li>
+          <li><a href="https://www.gdcye.com/" target="_blank" rel="noopener">云邦美站</a></li>
+          <li><a href="https://mp.uccu.com.cn/" target="_blank" rel="noopener">小程序商城</a></li>
+          <li><a href="https://www.hzie.com.cn/" target="_blank" rel="noopener">惠州市工程师学会</a></li>
+          <li><a href="https://www.zyyous.com/" target="_blank" rel="noopener">广东省湖南攸县商会</a></li>
+          <li><a href="http://www.91cailie.com/" target="_blank" rel="noopener">才猎天下</a></li>
+          <li><a href="https://www.gosite.com.cn/" target="_blank" rel="noopener">AI建站-跨境极站</a></li>
+          <li><a href="https://www.guancu.com/" target="_blank" rel="noopener">莞促集团</a></li>
+          <li><a href="https://www.ichangping.cn/" target="_blank" rel="noopener">东莞市常平个体私营企业协会</a></li>
+        <li><a href="https://www.gdiis.com" target="_blank" rel="noopener">广州纳斯智慧科技有限公司</a></li>
+        <li><a href="https://www.lecyun.com" target="_blank" rel="noopener">株洲伟达教育科技有限公司</a></li>
+        <li><a href="https://bsy.gdust.edu.cn" target="_blank" rel="noopener">大湾区产教联盟</a></li>
+        <li><a href="https://blue.baydea.com/" target="_blank" rel="noopener">全国跨境电子商务产教融合共同体</a></li>
+        <li><a href="https://fly.baydea.com/" target="_blank" rel="noopener">全国智能飞行器产教融合共同体</a></li>
+        <li><a href="https://robot.baydea.com/" target="_blank" rel="noopener">全国智能机器人产教融合共同体</a></li>
+      </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> 湾区（广东）数字经济研究院 版权所有</span>
+        <span>技术支持：<a href="https://www.gosite.com.cn" target="_blank" rel="noopener">极站GoSite</a></span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

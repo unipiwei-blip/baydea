@@ -86,6 +86,7 @@ def sub(pat, repl, s, flags=0):
 
 def build(a):
     s = TPL.read_text(encoding='utf-8')
+    s = s.replace('扫码添加微信咨询', '添加微信咨询')
     url = f'https://www.baydea.com/article/{a["file"]}'
     s = s.replace(OLD_URL, 'article/' + a['file'])
     s = s.replace(OLD_TITLE, a['title'])

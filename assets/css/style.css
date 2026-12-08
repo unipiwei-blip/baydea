@@ -560,7 +560,8 @@ a.news-card { display: flex; }
   .inews-item__body { padding: 20px 18px 22px; }
   .inews-item__cover { aspect-ratio: 16 / 9; }
   .inews-grid { grid-template-columns: 1fr; gap: 24px; }
-  .article-nav { margin-top: 44px; padding-top: 30px; }
+  .article-nav { gap: 8px; flex-wrap: nowrap; margin-top: 44px; padding-top: 30px; }
+  .article-nav .btn { padding: 10px 12px; font-size: 13px; white-space: nowrap; letter-spacing: 0; }
   /* 头部：LOGO 与院名严格单行 */
   .brand { gap: 10px; }
   .brand__mark { width: auto; height: 30px; }

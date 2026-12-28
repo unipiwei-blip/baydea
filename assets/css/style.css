@@ -581,3 +581,11 @@ a.news-card { display: flex; }
 
 /* ---------- v47: 正文加粗小标题段首空两字符 ---------- */
 .article-body h3, .article-body h4 { text-indent: 2em !important; }
+/* ---------- 正文段落与各级小标题统一段首空两字符 ---------- */
+.article-body p, .article-body p.lead, .article-body h2,
+.article-body h3, .article-body h4,
+.article-body details summary, .article-body details p {
+  text-align: left;
+  text-indent: 2em !important;
+  border-left: 0 !important;
+}
